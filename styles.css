@@ -1,0 +1,151 @@
+/* Reset general */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Contenedor principal con grid */
+body {
+  display: grid;
+  grid-template-areas:
+    "encabezado encabezado"
+    "menu contenido"
+    "pie pie";
+  grid-template-columns: 220px 1fr;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0d1117;
+  color: #e6edf3;
+}
+
+/* Encabezado */
+header {
+  grid-area: encabezado;
+  background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+  color: #00ffcc;
+  padding: 30px 20px;
+  text-align: center;
+  font-size: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  border-bottom: 3px solid #00ffcc;
+}
+
+header img {
+  width: 70px;
+  filter: drop-shadow(0 0 5px #00ffcc);
+}
+
+/* Menú lateral */
+nav {
+  grid-area: menu;
+  background: #161b22;
+  color: #e6edf3;
+  font-size: 16px;
+  padding: 20px;
+  border-right: 2px solid #00ffcc;
+}
+
+nav ul {
+  list-style: none;
+}
+
+nav ul li {
+  margin: 18px 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #e6edf3;
+  font-weight: bold;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00ffcc;
+  text-shadow: 0 0 8px #00ffcc;
+}
+
+/* Contenido */
+main {
+  grid-area: contenido;
+  background-color: #1c1f26;
+  padding: 25px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+.card {
+  background: #161b22;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 1px solid #2c5364;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 0 15px #00ffcc;
+}
+
+.card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 12px;
+  color: #00ffcc;
+  font-size: 1.2rem;
+}
+
+.card p {
+  margin: 0 12px 15px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: #c9d1d9;
+}
+
+/* Pie de página */
+.pie {
+  grid-area: pie;
+  background: #0d1117;
+  color: #8b949e;
+  text-align: end;
+  padding: 20px;
+  border-top: 2px solid #00ffcc;
+}
+
+.pie .socials {
+  margin-top: 12px;
+}
+
+.pie .socials a {
+  display: inline-block;
+  margin: 0 12px;
+}
+
+.pie .socials img {
+  width: 38px;
+  height: 38px;
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.pie .socials img:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 8px #00ffcc);
+}
+
+.copy {
+  margin-top: 12px;
+  color: #6e7681;
+  font-size: 0.85rem;
+  text-align: center;
+}
