@@ -1,11 +1,11 @@
-/* Reset general */
+/*Reset inicial*/
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Contenedor principal con grid */
+/*Contenedor principal*/
 body {
   display: grid;
   grid-template-areas:
@@ -20,7 +20,7 @@ body {
   color: #e6edf3;
 }
 
-/* Encabezado */
+/*Encabezado*/
 header {
   grid-area: encabezado;
   background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
@@ -40,7 +40,7 @@ header img {
   filter: drop-shadow(0 0 5px #00ffcc);
 }
 
-/* Menú lateral */
+/*Menú lateral*/
 nav {
   grid-area: menu;
   background: #161b22;
@@ -70,7 +70,7 @@ nav ul li a:hover {
   text-shadow: 0 0 8px #00ffcc;
 }
 
-/* Contenido */
+/*Contenido*/
 main {
   grid-area: contenido;
   background-color: #1c1f26;
@@ -113,7 +113,7 @@ main {
   color: #c9d1d9;
 }
 
-/* Pie de página */
+/* Pie*/
 .pie {
   grid-area: pie;
   background: #0d1117;
